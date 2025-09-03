@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* ======================================================= */
+  /* ==      TEMA KUSTOM UNTUK MUI DATAGRID (SPESIFIK)    == */
+  /* ======================================================= */
+
+  /* --- Light Mode Styles (Default) --- */
+  .datagrid-wrapper {
+    @apply rounded-lg overflow-hidden border-none shadow-md;
+  }
+
+  .MuiDataGrid-root {
+    @apply border-none bg-white font-outfit;
+  }
+  
+  /* Ganti dari .MuiDataGrid-columnHeader menjadi .MuiDataGrid-root .MuiDataGrid-columnHeader */
+  .MuiDataGrid-root .MuiDataGrid-columnHeader {
+    @apply bg-blue-light-900 text-blue-light-50 font-semibold;
+  }
+
+  .MuiDataGrid-root .MuiDataGrid-columnHeaderTitle {
+    @apply font-semibold uppercase;
+  }
+  
+  .MuiDataGrid-root .MuiDataGrid-columnHeaders {
+    @apply border-b border-gray-200;
+  }
+
+  .MuiDataGrid-root .MuiDataGrid-cell {
+    @apply text-gray-800 border-b border-gray-200;
+  }
+
+  .MuiDataGrid-root .MuiDataGrid-row:hover {
+    @apply bg-gray-100;
+  }
+
+  .MuiDataGrid-root .action-cell {
+    @apply flex items-center p-0 !important;
+  }
+
+  .MuiDataGrid-root .MuiDataGrid-footerContainer {
+    @apply bg-gray-50 text-gray-900 border-t border-gray-200;
+  }
+
+  .MuiDataGrid-root .MuiTablePagination-actions button {
+    @apply text-gray-600;
+  }
+  .MuiDataGrid-root .MuiTablePagination-actions button:disabled {
+    @apply text-gray-400;
+  }
+  .MuiDataGrid-root .MuiTablePagination-selectIcon {
+    @apply text-gray-600;
+  }
+
+  /* --- Dark Mode Styles --- */
+  .dark .datagrid-wrapper {
+    @apply border border-gray-800;
+  }
+
+  .dark .MuiDataGrid-root {
+    @apply bg-gray-900;
+  }
+
+  .dark .MuiDataGrid-root .MuiDataGrid-columnHeader {
+    @apply bg-blue-light-950 text-gray-50;
+  }
+  
+  .dark .MuiDataGrid-root .MuiDataGrid-columnHeaders {
+    @apply border-b border-gray-700;
+  }
+  
+  .dark .MuiDataGrid-root .MuiDataGrid-cell {
+    @apply text-gray-300 border-b-gray-800;
+  }
+
+  .dark .MuiDataGrid-root .MuiDataGrid-row:hover {
+    @apply bg-gray-800;
+  }
+
+  .dark .MuiDataGrid-root .MuiDataGrid-footerContainer {
+    @apply bg-gray-800 text-gray-100 border-t-gray-700;
+  }
+
+  .dark .MuiDataGrid-root .MuiTablePagination-actions button {
+    @apply text-gray-300;
+  }
+  .dark .MuiDataGrid-root .MuiTablePagination-actions button:disabled {
+    @apply text-gray-700;
+  }
+  .dark .MuiDataGrid-root .MuiTablePagination-selectIcon {
+    @apply text-gray-300;
+  }
+}
